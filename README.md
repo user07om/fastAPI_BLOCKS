@@ -3,7 +3,7 @@
  - it has the folders as FIRST, SECOND... where each defines the depth of fastAPI.
  - it has the files as FILENAME.md
 
-The FastAPI repo is here: https://github.com/user07om/fastapi
+The FastAPI repo link is: https://github.com/tiangolo/fastapi
 
 ## FIRST block:
 FastAPI project skeletor project structure, routers, dependency injection, pydantic settings, 
